@@ -1,4 +1,4 @@
-# Hi, I'm Daanysh
+# Hi, I'm Danysh
 
 I am a systems and cloud infrastructure enthusiast focused on building, automating, and troubleshooting enterprise environments. I am actively building out hands-on labs and currently seeking entry-level roles in Cloud Support, IT Support, or System Administration. 
 
