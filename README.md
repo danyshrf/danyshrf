@@ -14,7 +14,7 @@ I am a systems and cloud infrastructure enthusiast focused on building, automati
 - Practicing real-world troubleshooting scenarios
 - Documenting incidents and root cause analysis
 - Improving Bash scripting skills
-- Learning DevOps step by step (CI/CD, Docker, automation)
+- Learning AWS and Devops Fundamentals
 
 ## Learning Approach
 
